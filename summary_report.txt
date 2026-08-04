@@ -1,0 +1,29 @@
+========================================
+       AUTOMATED DATA ANALYZER
+========================================
+
+SUMMARY STATISTICS
+----------------------------------------
+Total Students: 12
+Average Score: 70.67
+
+TOP PERFORMERS
+----------------------------------------
+Aarav Sharma - 85
+Neha Shah - 91
+Ananya Joshi - 88
+Ishita Rao - 94
+Arjun Kulkarni - 81
+
+AT-RISK STUDENTS
+----------------------------------------
+Priya Patel - Score: 42 - Attendance: 65
+Rahul Verma - Score: 35 - Attendance: 54
+Aditya Singh - Score: 67 - Attendance: 73
+Karan Gupta - Score: 39 - Attendance: 61
+
+DEPARTMENT AVERAGES
+----------------------------------------
+IT - 79.75
+CMPN - 63.0
+EXCS - 69.25
